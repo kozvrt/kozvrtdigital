@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"MUGO","description":"Websites, Google Business Profile setup and review replies for small businesses.","telephone":"removed","email":"Kozvrt@gmail.com","priceRange":"$499+"}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"MUGO","description":"Websites, Google Business Profile setup and review replies for small businesses.","email":"Kozvrt@gmail.com","priceRange":"$499+"}
 </script>
 <style>
 :root{--ink:#10233A;--ground:#F7F5F0;--sand:#EEEAE2;--line:#E4DFD4;--body:#3B4A5C;--muted:#4A5568;--pale:#C9D3DF;--accent:#C2410C;--accent-d:#9A3412}
@@ -127,7 +127,7 @@ footer a{color:var(--pale)}
 <p class="lead">We build your website, set up your Google Business Profile, and keep both up to date every month, so local customers can find you, trust you and call you.</p>
 <div class="row">
 <a class="btn btn-p" href="#contact">Get a free homepage mockup</a>
-<a class="btn btn-o" href="sms:removed">Text (phone removed)</a>
+<a class="btn btn-o" href="mailto:Kozvrt@gmail.com?subject=Free%20homepage%20mockup">Email us</a>
 </div>
 <p class="small">Websites from $499. See your homepage before you pay a cent.</p>
 </div>
@@ -181,7 +181,7 @@ footer a{color:var(--pale)}
 <div class="wrap stack" style="gap:40px">
 <div class="stack"><p class="eyebrow">How it works</p><h2>From first message to live site, without the headache</h2></div>
 <div class="grid">
-<div class="step"><span class="dot">1</span><h3>Send us a message</h3><p>Text, email or fill out the form. Tell us what your business does. We reply within 1 business day.</p></div>
+<div class="step"><span class="dot">1</span><h3>Send us a message</h3><p>Email us or fill out the form. Tell us what your business does. We reply within 1 business day.</p></div>
 <div class="step"><span class="dot">2</span><h3>Free homepage mockup</h3><p>Within 2 business days you get a preview of your new homepage. No payment needed to see it.</p></div>
 <div class="step"><span class="dot">3</span><h3>Launch in about a week</h3><p>Once you approve it and send your photos and details, your site goes live within 7 days.</p></div>
 <div class="step"><span class="dot">4</span><h3>We keep it fresh</h3><p>On a monthly plan, we handle updates, review replies and posts for you.</p></div>
@@ -341,10 +341,9 @@ footer a{color:var(--pale)}
 <h2>Get a free homepage mockup</h2>
 <p style="font-size:18px">Tell us a little about your business and we'll send you a preview of your new homepage within 2 business days. Free, no obligation.</p>
 <div class="links">
-<a href="sms:removed">Text: (phone removed)</a>
 <a href="mailto:Kozvrt@gmail.com?subject=Free%20homepage%20mockup">Email: Kozvrt@gmail.com</a>
 </div>
-<p>Text or email is the fastest way to reach us. We reply within 1 business day.</p>
+<p>Email or the form is the fastest way to reach us. We reply within 1 business day.</p>
 <p>We work with businesses everywhere, 100% online.</p>
 </div>
 <form id="lead" action="https://formsubmit.co/Kozvrt@gmail.com" method="POST">
@@ -376,7 +375,7 @@ footer a{color:var(--pale)}
 <div class="wrap">
 <span class="brand" style="font-size:16px;color:var(--ground)">MUGO</span>
 <span>Websites &amp; Google listings for small businesses</span>
-<span><a href="https://kozvrt.github.io" target="_blank" rel="noopener">Developer portfolio</a> · <a href="sms:removed">(phone removed)</a> · <a href="mailto:Kozvrt@gmail.com">Kozvrt@gmail.com</a> · © 2026</span>
+<span><a href="https://kozvrt.github.io" target="_blank" rel="noopener">Developer portfolio</a> · <a href="mailto:Kozvrt@gmail.com">Kozvrt@gmail.com</a> · © 2026</span>
 </div>
 </footer>
 
@@ -397,7 +396,7 @@ fetch('https://formsubmit.co/ajax/Kozvrt@gmail.com',{method:'POST',headers:{'Con
 .catch(function(){
 var body='Name: '+(data.name||'')+'\nBusiness: '+(data.business||'')+'\nPhone: '+(data.phone||'')+'\nEmail: '+(data.email||'')+'\nReply by: '+(data.reply_by||'')+'\nCurrent website: '+(data.current_website||'')+'\n\n'+(data.message||'');
 status.style.color='#B91C1C';
-status.innerHTML='That did not send. <a href="mailto:Kozvrt@gmail.com?subject='+encodeURIComponent('Free homepage mockup')+'&body='+encodeURIComponent(body)+'">Tap here to email it instead</a>, or text (phone removed).';
+status.innerHTML='That did not send. <a href="mailto:Kozvrt@gmail.com?subject='+encodeURIComponent('Free homepage mockup')+'&body='+encodeURIComponent(body)+'">Tap here to email it instead</a>.';
 })
 .then(function(){btn.disabled=false;});
 });
