@@ -1,406 +1,295 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MUGO | Websites for Small Businesses</title>
-<meta name="description" content="Websites, Google Business Profile setup and review replies for small businesses. Sites from $499, live in about a week. Free homepage mockup. Services by Kozvrt — Software Engineer, Web &amp; Graphic Designer, Social Media Marketer and AI Expert.">
-<meta property="og:title" content="MUGO | Websites for Small Businesses">
-<meta property="og:description" content="We build your website, set up your Google listing and keep both up to date. Free homepage mockup in 2 business days. Services by Kozvrt — Software Engineer, Web &amp; Graphic Designer, Social Media Marketer and AI Expert.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#10233A">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310233A'/%3E%3Cpath d='M20 14v36M22 32l20-18M22 32l20 18' stroke='%23F7F5F0' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"MUGO","description":"Websites, Google Business Profile setup and review replies for small businesses.","email":"Kozvrt@gmail.com","priceRange":"$499+"}
-</script>
-<style>
-:root{--ink:#10233A;--ground:#F7F5F0;--sand:#EEEAE2;--line:#E4DFD4;--body:#3B4A5C;--muted:#4A5568;--pale:#C9D3DF;--accent:#C2410C;--accent-d:#9A3412}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--ground);line-height:1.55;-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,ul{margin:0}
-h1,h2,.brand,.num,.price{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700}
-h1{font-size:clamp(38px,5vw,64px);line-height:1.05;letter-spacing:-.02em}
-h2{font-size:clamp(28px,3.4vw,44px);line-height:1.1}
-h3{font-size:20px}
-a{color:var(--accent)}a:hover{color:var(--accent-d)}
-:focus-visible{outline:3px solid #2563EB;outline-offset:2px}
-.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:9}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.sec{padding:88px 0}
-.stack{display:flex;flex-direction:column;gap:12px}
-.eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-.lead{font-size:19px;color:var(--body);max-width:36rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:10px;font-weight:600;font-size:17px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
-.btn-p{background:var(--accent);color:#fff}.btn-p:hover{background:var(--accent-d);color:#fff}
-.btn-o{border-color:var(--ink);color:var(--ink)}.btn-o:hover{background:var(--ink);color:#fff}
-.btn-l{background:var(--ground);color:var(--ink)}.btn-l:hover{background:#fff;color:var(--ink)}
-header{border-bottom:1px solid var(--line);background:var(--ground);position:sticky;top:0;z-index:5}
-.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
-.brand{font-size:22px;color:var(--ink);text-decoration:none}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;font-size:15px;font-weight:500}
-nav a{color:var(--ink);text-decoration:none;padding:10px 0}
-nav .btn{min-height:44px;padding:0 18px;font-size:15px;color:#fff}
-.hero{display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding-top:72px;padding-bottom:72px}
-.hero>div{flex:1 1 440px;min-width:0}
-.hero .copy{display:flex;flex-direction:column;gap:22px}
-.kicker{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.row{display:flex;flex-wrap:wrap;gap:12px}
-.small{font-size:15px;color:var(--muted)}
-.byline{font-size:15px;line-height:1.5;color:var(--muted);margin-top:-10px;max-width:36rem}
-.mock{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 48px rgba(16,35,58,.12);overflow:hidden}
-.mock .chrome{display:flex;align-items:center;gap:6px;padding:12px 14px;background:var(--sand)}
-.mock .chrome i{width:10px;height:10px;border-radius:50%;background:#CFC8BA}
-.mock .chrome b{margin-left:10px;flex:1;background:#fff;border-radius:6px;padding:4px 10px;font-size:12px;font-weight:400;color:var(--muted)}
-.mock .in{padding:28px;display:flex;flex-direction:column;gap:16px}
-.mock .t{font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:700;line-height:1.1}
-.pill{border:1px solid #CFC8BA;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.tiles span{height:72px;border-radius:8px}
-.gbp{border:1px solid var(--line);border-radius:12px;padding:16px;background:#FBFAF7;display:flex;flex-direction:column;gap:8px}
-.dark{background:var(--ink);color:var(--ground)}.dark p{color:var(--pale)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
-.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:10px}
-.card p,.step p{color:var(--body)}
-.num{color:var(--accent)}
-.sand{background:var(--sand)}
-.step{display:flex;flex-direction:column;gap:12px}
-.dot{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700}
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
-.plan{background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:16px}
-.plan p{color:var(--body)}.plan ul{padding-left:20px;display:flex;flex-direction:column;gap:8px;color:var(--body)}
-.plan .btn{margin-top:auto}
-.price{font-size:40px;line-height:1;color:var(--ink)}.price small{font-family:Inter,sans-serif;font-size:16px;font-weight:500;color:var(--muted)}
-.plan.dark{background:var(--ink);border-color:var(--ink)}.plan.dark h3,.plan.dark .price{color:var(--ground)}.plan.dark p,.plan.dark ul,.plan.dark .price small{color:var(--pale)}
-.tag{background:var(--ground);color:var(--ink);font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
-.between{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 28px}
-.note ul{padding-left:20px;display:flex;flex-direction:column;gap:8px;color:var(--body);margin-top:12px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;font-weight:500}.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px}
-.faq{max-width:860px}
-details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px}
-summary{font-weight:600;font-size:18px;cursor:pointer}
-details p{margin-top:12px;color:var(--body)}
-.contact{display:flex;flex-wrap:wrap;gap:56px}
-.contact>*{flex:1 1 380px;min-width:0}
-.contact .links{display:flex;flex-direction:column;gap:10px;font-size:18px}.contact .links a{color:var(--ground);font-weight:600}
-form{background:var(--ground);color:var(--ink);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:16px}
-.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
-.f{display:flex;flex-direction:column;gap:6px}
-label,legend{font-weight:600;font-size:14px}
-input[type=text],input[type=tel],input[type=email],textarea{font:inherit;min-height:46px;border:1px solid #8C8472;border-radius:8px;padding:10px 12px;background:#fff;color:var(--ink);width:100%}
-fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
-fieldset label{font-weight:500;font-size:16px;display:inline-flex;align-items:center;gap:8px;min-height:44px}
-.hp{position:absolute;left:-9999px}
-#status{font-weight:600;min-height:1.5em}
-footer{background:#0B1A2C;color:var(--pale);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:28px;padding-bottom:28px}
-footer a{color:var(--pale)}
-@media(max-width:640px){.sec{padding:64px 0}.hero{padding-top:48px;padding-bottom:56px;gap:40px}nav a:not(.btn){display:none}form,.plan{padding:24px}}
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mügo</title>
+<meta name="claude:search" content="Website of Mügo, software and services by Kozvrt. Tools: GOZU, SP!T and Gameforce, with more coming. Services: Stratlog, websites, design and video, Discord server builds, Lustre Noir. Each has its own page with pictures, how to start and what you need. Visitors ask for a key and enter it on the Downloads page. Sky blue and charcoal, with a Mügo wordmark whose ü is a face that follows the pointer.">
+<meta name="description" content="Software and Services by Kozvrt, all under one roof.">
+<script>document.documentElement.className='js'</script>
+<style>@font-face{font-family:Unbounded;font-weight:500;font-display:swap;src:url(fonts/unbounded-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Unbounded;font-weight:700;font-display:swap;src:url(fonts/unbounded-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Onest;font-weight:400;font-display:swap;src:url(fonts/onest-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Onest;font-weight:500;font-display:swap;src:url(fonts/onest-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Onest;font-weight:700;font-display:swap;src:url(fonts/onest-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:dark;--sky:#7cc8f5;--char:#17191c;--pan:#202327;--line:#34393f;--txt:#eef2f4;--mut:#a9b2b9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--char);color:var(--txt);font:17px/1.55 Onest,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Onest,sans-serif;line-height:1.14;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,4vw,46px);font-weight:700}
+h2{font-size:clamp(21px,2.4vw,28px);font-weight:700;margin-top:clamp(40px,5vw,64px)}
+h3{font-size:18px;font-weight:700}
+p{margin:14px 0 0}
+a{color:inherit}
+img,svg{max-width:100%;height:auto;display:block}
+.in{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.lead{font-size:19px;font-weight:500;max-width:52ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px Onest,sans-serif;text-decoration:none;background:var(--txt);color:var(--char);border:0;cursor:pointer}
+.btn:hover{filter:brightness(.93)}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.dark{background:var(--char);color:#fff}
+.btn.pc{background:var(--c);color:#14161a}.btn.pc.line{background:none;color:var(--txt)}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.js .v{display:none}.js .v.on{display:block}
+.v{padding-bottom:clamp(48px,7vw,96px)}
+.bd{display:inline-flex;align-items:center;gap:7px;font:700 13px Onest,sans-serif;border-radius:999px;padding:6px 13px;white-space:nowrap;vertical-align:middle}
+.bd.inv{background:var(--sky);color:var(--char);padding-left:10px}.bd.live{background:#1f3b2c;color:#86f2bb}.bd.soon{background:#2c3035;color:#c6ced4}
+
+.topbar{position:sticky;top:0;z-index:5;background:var(--sky);color:var(--char)}
+.topbar .in{display:flex;align-items:center;gap:8px 26px;min-height:64px;flex-wrap:wrap}
+.brand{font:700 21px Unbounded,sans-serif;text-decoration:none;margin-right:auto}
+.topbar nav{display:flex;gap:4px 24px;flex-wrap:wrap}
+.topbar nav a{text-decoration:none;font-weight:500;padding:10px 0;border-bottom:3px solid transparent}
+.topbar nav a:hover,.topbar nav a[aria-current]{border-bottom-color:var(--char)}
+#menu{display:none;font:700 16px Onest,sans-serif;background:var(--char);color:#fff;border:0;border-radius:999px;min-height:44px;padding:0 18px}
+@media(max-width:860px){#menu{display:block}.topbar nav{display:none;flex-basis:100%;flex-direction:column;gap:0;padding-bottom:12px}.topbar nav.open{display:flex}.topbar nav a{padding:13px 0;border-bottom:1px solid #5fb1e2}}
+
+.hero{background:var(--sky);color:var(--char);overflow:hidden}
+.hero .in{display:grid;gap:clamp(18px,3vw,34px);padding-top:clamp(8px,2vw,28px)}
+.hero p{font-size:18px;max-width:46ch}
+.say{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px}
+.say .go{margin:0}.hero .btn{background:var(--char);color:#fff}.hero .btn.line{background:none;color:var(--char)}
+.word{width:100%;margin-bottom:clamp(14px,2.4vw,34px)}
+.word path,.word circle.o{fill:none;stroke:var(--char);stroke-width:58;stroke-linecap:round;stroke-linejoin:round}
+.eye{fill:#fff}.pup{fill:var(--char);transition:transform .12s ease-out}
+.lid{fill:var(--sky);transform:scaleY(0);transform-box:fill-box;transform-origin:top;animation:blink 5.5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(0)}96.5%{transform:scaleY(1)}}
+
+.hd{display:flex;align-items:end;justify-content:space-between;gap:16px}.hd a{font-weight:700;white-space:nowrap}
+.head{padding-top:clamp(28px,4vw,56px)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.cards.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.c{display:flex;flex-direction:column;align-items:flex-start;gap:12px;background:var(--pan);border:1px solid var(--line);border-radius:18px;padding:24px;text-decoration:none}
+.c:hover{border-color:var(--c,var(--sky))}
+.c h3{font-size:22px;color:var(--c,var(--txt));overflow-wrap:anywhere}.c p{margin:0;color:var(--mut)}
+.c .more{margin-top:auto;padding-top:6px;font-weight:700;text-decoration:underline;text-underline-offset:5px}
+.cards.small .c{padding:20px}.cards.small h3{font-size:19px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chips a{border:1px solid var(--line);border-radius:999px;padding:9px 16px;text-decoration:none;font-weight:500}.chips a:hover{border-color:var(--sky)}
+@media(max-width:1000px){.cards.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.cards.four{grid-template-columns:minmax(0,1fr)}}
+
+.passband{background:var(--sky);color:var(--char);margin-top:clamp(48px,7vw,96px)}
+#key .passband{margin-top:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(40px,6vw,84px)}
+.passband h2{margin-top:0}.passband p{max-width:50ch}.passband .btn.line{color:var(--char)}
+.pcard{filter:drop-shadow(14px 18px 0 #4f9fcd)}
+.steps{margin:20px 0 0;padding-left:22px}.steps li{padding:5px 0 5px 6px}
+.mail{font-weight:500}
+
+.back{display:inline-block;margin-bottom:14px;font-weight:700;color:var(--mut);text-decoration:none}.back::before{content:"\2039\00a0"}.back:hover{color:var(--txt)}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(26px,4vw,52px) 0}
+.top.one{grid-template-columns:minmax(0,1fr);max-width:820px;margin-left:0;padding-left:max(5vw,16px)}
+.prod h1{color:var(--c);margin-bottom:14px;overflow-wrap:anywhere}
+.works{color:var(--mut);font-size:15px}
+.shot{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--pan)}
+.ex{position:absolute;right:12px;bottom:12px;font:500 13px Onest,sans-serif;background:rgba(0,0,0,.6);color:#fff;border-radius:999px;padding:4px 11px}
+.shot img,.shot svg{width:100%}
+.shot img.ph{width:auto;max-height:520px;margin:22px auto;border-radius:22px;border:1px solid var(--line)}
+.will{margin:22px 0 0;padding:0;list-style:none}.will li{padding:12px 0;border-top:1px solid var(--line)}.will li:last-child{border-bottom:1px solid var(--line)}
+.feat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:30px}
+.feat:nth-of-type(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.feat:nth-of-type(even) .shot{order:2}
+.feat h3{font-size:clamp(20px,2.2vw,26px);color:var(--c)}.feat p{color:var(--mut);font-size:18px}
+.also{margin-top:44px}.also ul{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0;padding:0;list-style:none}
+.also li{border:1px solid var(--line);border-radius:999px;padding:9px 16px}
+.band{background:var(--pan);margin-top:clamp(44px,6vw,72px)}
+.start{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);padding-block:clamp(36px,5vw,64px)}
+.start h2{margin-top:0}
+.start ol{margin:18px 0 0;padding-left:24px}.start li{padding:8px 0 8px 6px}.start li::marker{font-weight:700;color:var(--c)}
+.dl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:22px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--char)}
+.dl span{display:block;color:var(--mut);font-size:15px}.dl .btn{background:var(--c);color:#14161a}
+.needs{margin:18px 0 0}.needs div{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.needs dt{color:var(--mut)}.needs dd{margin:0}
+.needs.wide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.note{color:var(--mut);font-size:15px;margin-top:26px}
+.ask{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:clamp(40px,5vw,64px)}.ask h2{margin:0}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.plans>div{background:var(--pan);border:1px solid var(--line);border-radius:18px;padding:24px}
+.amt{margin-top:10px;color:var(--mut)}.amt b{font:700 34px Unbounded,sans-serif;color:var(--c)}
+.plans ul{margin:16px 0 0;padding:0;list-style:none}.plans li{padding:9px 0;border-top:1px solid var(--line)}
+.extras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;margin:30px 0 0}
+.extras div{border-top:2px solid var(--c);padding:14px 0}.extras dt{font-weight:700}.extras dt b{display:block;color:var(--c)}.extras dd{margin:6px 0 0;color:var(--mut)}
+@media(max-width:900px){.extras{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.top,.feat,.feat:nth-of-type(even),.start,.two,.plans,.needs.wide{grid-template-columns:minmax(0,1fr)}.feat:nth-of-type(even) .shot{order:0}}
+@media(max-width:480px){.needs div{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+.keyform{margin-top:26px;max-width:720px}.keyform label{font-weight:700}
+.keyform div{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.keyform input{flex:1 1 280px;min-height:52px;border-radius:14px;border:2px solid var(--line);background:var(--pan);color:var(--txt);padding:0 16px;font:500 18px ui-monospace,Consolas,monospace;letter-spacing:.04em;text-transform:uppercase}
+.keyform input:focus{border-color:var(--sky);outline:0}
+.keyform .btn{background:var(--sky)}
+#keymsg{min-height:1.6em;font-weight:500}
+.dls{margin-top:20px}.dls div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.dls b{font:700 19px Unbounded,sans-serif;color:var(--c)}.dls span{grid-column:1;color:var(--mut)}
+.dls em{grid-column:2;grid-row:1/3;font-style:normal;display:inline-flex;align-items:center;gap:7px;color:var(--mut);font-size:15px}
+@media(max-width:560px){.dls em{grid-column:1;grid-row:auto}}
+
+footer{border-top:1px solid var(--line)}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 26px;padding-block:30px;color:var(--mut);font-size:15px}
+footer b{font:700 17px Unbounded,sans-serif;color:var(--txt);margin-right:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header>
-<div class="wrap bar">
-<a class="brand" href="#top">MUGO</a>
-<nav aria-label="Main">
-<a href="#services">Services</a>
-<a href="#how">How it works</a>
-<a href="#plans">Pricing</a>
-<a href="#creative">Creative</a>
-<a href="#faq">FAQ</a>
-<a href="#dev">About the dev</a>
-<a class="btn btn-p" href="#contact">Get a free mockup</a>
-</nav>
-</div>
-</header>
-
-<main id="main">
-<section id="top" class="wrap hero">
-<div class="copy">
-<p class="kicker">For small businesses everywhere</p>
-<p class="byline">Services by Kozvrt — Software Engineer, Web &amp; Graphic Designer, Social Media Marketer and AI Expert</p>
-<h1>Websites for small businesses. Live in about a week.</h1>
-<p class="lead">We build your website, set up your Google Business Profile, and keep both up to date every month, so local customers can find you, trust you and call you.</p>
-<div class="row">
-<a class="btn btn-p" href="#contact">Get a free homepage mockup</a>
-<a class="btn btn-o" href="mailto:Kozvrt@gmail.com?subject=Free%20homepage%20mockup">Email us</a>
-</div>
-<p class="small">Websites from $499. See your homepage before you pay a cent.</p>
-</div>
-<div class="mock" aria-hidden="true">
-<div class="chrome"><i></i><i></i><i></i><b>yourbusiness.com</b></div>
-<div class="in">
-<span class="kicker" style="font-size:12px">Sample site</span>
-<span class="t">Sample Landscaping Co.</span>
-<span style="font-size:15px;color:var(--body)">Lawn care, cleanups and patios, done right.</span>
-<div class="row" style="gap:10px"><span style="background:var(--accent);color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;font-weight:600">Call for a quote</span><span style="border:1px solid #CFC8BA;padding:10px 16px;border-radius:8px;font-size:14px;font-weight:600">Our work</span></div>
-<div class="tiles"><span style="background:#DCE7D5"></span><span style="background:#E9E1D0"></span><span style="background:#D6E1EA"></span></div>
-<div class="gbp">
-<span style="font-size:12px;font-weight:600;color:var(--muted)">Google Business Profile</span>
-<span style="font-weight:600">Sample Landscaping Co.</span>
-<span style="font-size:13px;color:#047857;font-weight:600">Open today · hours always up to date</span>
-<div class="row" style="gap:8px"><span class="pill">Call</span><span class="pill">Directions</span><span class="pill">Website</span></div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="dark sec" style="padding:64px 0">
-<div class="wrap stack" style="gap:32px">
-<h2 style="font-size:clamp(26px,3vw,38px);max-width:40rem">Most customers search online before they call. Here's what they find when you're not ready.</h2>
-<div class="grid">
-<div class="stack" style="gap:8px"><h3>No website</h3><p>They pick the competitor who has one, even if your work is better.</p></div>
-<div class="stack" style="gap:8px"><h3>An outdated Google listing</h3><p>Wrong hours or an old phone number send calls to voicemail, or nowhere.</p></div>
-<div class="stack" style="gap:8px"><h3>Reviews with no replies</h3><p>It looks like nobody's minding the shop. A quick, friendly reply changes that.</p></div>
-</div>
-</div>
-</section>
-
-<section id="services" class="sec">
-<div class="wrap stack" style="gap:40px">
-<div class="stack"><p class="eyebrow">Services</p><h2>Everything you need to show up online</h2></div>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px">
-<div class="card"><span class="num">01</span><h3>Website design &amp; build</h3><p>A clean, fast, mobile-friendly site with your services, photos, service area and a contact form.</p></div>
-<div class="card"><span class="num">02</span><h3>Google Business Profile</h3><p>We set up or clean up your listing so you show up on Google Maps with the right hours, photos and details.</p></div>
-<div class="card"><span class="num">03</span><h3>Review replies</h3><p>Every Google review gets a professional reply, good or bad, so customers see that you care.</p></div>
-<div class="card"><span class="num">04</span><h3>Monthly updates</h3><p>New prices, seasonal specials, holiday hours: send us a text and we'll update your site and listing.</p></div>
-<div class="card"><span class="num">05</span><h3>Local search basics</h3><p>Your site is set up so people nearby can find you when they search for what you do.</p></div>
-<div class="card"><span class="num">06</span><h3>Social &amp; Google posts</h3><p>Regular posts that show off your work and keep your business looking active.</p></div>
-<div class="card"><span class="num">07</span><h3>Graphic design</h3><p>Logos, brand kits, social graphics, flyers and menus that match your business.</p></div>
-<div class="card"><span class="num">08</span><h3>Video editing &amp; content</h3><p>Short-form video edits, captions and content made for your brand.</p></div>
-<div class="card"><span class="num">09</span><h3>Social media marketing</h3><p>Content calendars, posting strategy and organic engagement growth.</p></div>
-</div>
-</div>
-</section>
-
-<section id="how" class="sand sec">
-<div class="wrap stack" style="gap:40px">
-<div class="stack"><p class="eyebrow">How it works</p><h2>From first message to live site, without the headache</h2></div>
-<div class="grid">
-<div class="step"><span class="dot">1</span><h3>Send us a message</h3><p>Email us or fill out the form. Tell us what your business does. We reply within 1 business day.</p></div>
-<div class="step"><span class="dot">2</span><h3>Free homepage mockup</h3><p>Within 2 business days you get a preview of your new homepage. No payment needed to see it.</p></div>
-<div class="step"><span class="dot">3</span><h3>Launch in about a week</h3><p>Once you approve it and send your photos and details, your site goes live within 7 days.</p></div>
-<div class="step"><span class="dot">4</span><h3>We keep it fresh</h3><p>On a monthly plan, we handle updates, review replies and posts for you.</p></div>
-</div>
-</div>
-</section>
-
-<section id="plans" class="sec">
-<div class="wrap stack" style="gap:40px">
-<div class="stack"><p class="eyebrow">Pricing</p><h2>Simple pricing, no surprises</h2><p class="lead">Start with a site. Add a monthly plan if you want us to keep it working for you.</p></div>
-<div class="plans">
-<div class="plan">
-<h3>Launch</h3>
-<p>Your new website and Google listing, done for you.</p>
-<p class="price">$499 <small>one-time</small></p>
-<ul>
-<li>Mobile-friendly website, up to 5 pages</li>
-<li>Contact form and tap-to-call button</li>
-<li>Google Business Profile setup or cleanup</li>
-<li>Local search basics</li>
-<li>2 rounds of changes before launch</li>
-<li>First year of hosting included</li>
-</ul>
-<a class="btn btn-o" href="#contact">Get started</a>
-</div>
-<div class="plan dark">
-<div class="between"><h3>Care</h3><span class="tag">Most popular</span></div>
-<p>We keep your site and listing up to date every month.</p>
-<p class="price">$99 <small>/ month</small></p>
-<ul>
-<li>Hosting and site upkeep</li>
-<li>Up to 5 updates a month, done within 2 business days</li>
-<li>Replies to all your Google reviews</li>
-<li>Monthly Google listing check</li>
-<li>No contract. Cancel anytime.</li>
-</ul>
-<a class="btn btn-l" href="#contact">Choose Care</a>
-</div>
-<div class="plan">
-<h3>Growth</h3>
-<p>For businesses that want to stay busy all year.</p>
-<p class="price">$249 <small>/ month</small></p>
-<ul>
-<li>Everything in Care</li>
-<li>Up to 10 updates a month</li>
-<li>4 social posts a month for Facebook and Instagram</li>
-<li>2 Google posts or offers a month</li>
-<li>A seasonal promo page each quarter</li>
-</ul>
-<a class="btn btn-o" href="#contact">Choose Growth</a>
-</div>
-</div>
-<div class="stack" style="gap:12px;margin-top:24px" id="creative">
-<p class="eyebrow">Creative services</p><h2 style="font-size:clamp(24px,2.8vw,34px)">Design, video and social media</h2><p class="lead">Priced to fit the job. Tell us what you need and we'll send you a quote.</p>
-</div>
-<div class="plans">
-<div class="plan dark">
-<h3>Graphic design package</h3>
-<p>Branding and graphics that make your business look sharp and consistent.</p>
-<p class="price"><small>from</small> $199 <small>one-time</small></p>
-<ul>
-<li>Logo Essentials: $199</li>
-<li>Brand Kit: $399</li>
-<li>Full Brand Launch: $699</li>
-<li>Single posts from $35, flyers $99</li>
-<li>Logos, brand kits, social post and thumbnail design, flyers, menus and promo graphics</li>
-<li><strong>Website + Brand Kit bundle: $799</strong></li>
-</ul>
-<a class="btn btn-l" href="#contact">Request a quote</a>
-</div>
-<div class="plan">
-<h3>Video editing</h3>
-<p>Short, clean video edits made for the way people watch today.</p>
-<p class="price"><small>from</small> $40 <small>per edit</small></p>
-<ul>
-<li>Standard edit: $75</li>
-<li>Monthly reel packs: $299 for 6, $549 for 12, $899 for 20</li>
-<li>YouTube edits from $199</li>
-<li>Short-form edits for Reels, TikTok and Shorts, with captions and motion text</li>
-</ul>
-<a class="btn btn-o" href="#contact">Request a quote</a>
-</div>
-<div class="plan">
-<h3>Content creation</h3>
-<p>Posts, videos and graphics that fit your brand and your customers.</p>
-<p class="price"><small>from</small> $349 <small>/ month</small></p>
-<ul>
-<li>8 posts: $349 / month</li>
-<li>16 posts including 4 videos: $649 / month</li>
-<li>24 posts including 8 videos: $999 / month</li>
-</ul>
-<a class="btn btn-o" href="#contact">Request a quote</a>
-</div>
-<div class="plan">
-<h3>Social media marketing &amp; engagement growth</h3>
-<p>A steady plan for showing up and building organic engagement.</p>
-<p class="price"><small>from</small> $399 <small>/ month</small></p>
-<ul>
-<li>Starter: $399 / month</li>
-<li>Growth: $749 / month <span class='tag' style='background:var(--sand)'>Most popular</span></li>
-<li>Pro: $1,199 / month</li>
-<li>Content calendars, posting strategy and platform optimization</li>
-<li>Ad spend billed separately. Website clients save 15% on monthly plans.</li>
-</ul>
-<a class="btn btn-o" href="#contact">Request a quote</a>
-</div>
-</div>
-<p class="small" style="margin-top:4px"><strong>Launch offer:</strong> 20% off through Feb 28, 2027. Prices are starting points; no results are guaranteed.</p>
-<div class="note">
-<h3>The terms, in plain English</h3>
-<ul>
-<li><strong>The mockup is free.</strong> If you don't love it, you owe nothing.</li>
-<li><strong>Launch is paid in two halves:</strong> $249.50 when you approve the mockup, and $249.50 when your site goes live.</li>
-<li><strong>Monthly plans are month to month.</strong> No contract. Cancel anytime and your plan runs through the end of the month you paid for.</li>
-<li><strong>You own it.</strong> Your domain name, your content and your Google Business Profile are yours. If you ever leave, we send you your site files.</li>
-<li><strong>Your domain name is separate.</strong> It usually costs about $15 to $25 a year, and we help you register it in your own name.</li>
-<li><strong>Hosting after year one</strong> is $10 a month, or included free with any monthly plan.</li>
-</ul>
-</div>
-</div>
-</section>
-
-<section class="sand" style="padding:56px 0">
-<div class="wrap stack" style="gap:20px">
-<h2 style="font-size:26px">Built for local businesses like yours</h2>
-<div class="chips"><span>Landscapers</span><span>Contractors</span><span>Salons &amp; barbers</span><span>Restaurants &amp; delis</span><span>Cleaning services</span><span>Auto shops</span><span>Plumbers &amp; electricians</span><span>Pet groomers</span></div>
-</div>
-</section>
-
-<section id="faq" class="sec">
-<div class="wrap faq stack" style="gap:28px">
-<h2>Questions</h2>
-<div class="stack">
-<details><summary>Do I need to know anything about tech?</summary><p>No. You tell us about your business and send a few photos. We handle the building, setup and updates.</p></details>
-<details><summary>How fast can my site be live?</summary><p>You get a free homepage mockup within 2 business days. After you approve it and send your photos and details, your site goes live within 7 days.</p></details>
-<details><summary>How are you this fast and this affordable?</summary><p>We use modern AI tools to do the heavy lifting, and a real person checks every page and every review reply before it goes out. You get agency-quality work without the agency price.</p></details>
-<details><summary>I already have a website. Can you redo it?</summary><p>Yes. We can refresh your current site or rebuild it, and you keep your existing domain name.</p></details>
-<details><summary>Who owns the website?</summary><p>You do. Your domain name, your content and your Google Business Profile stay in your name. If you ever leave, we send you your site files.</p></details>
-<details><summary>Is there a contract?</summary><p>No. Monthly plans are month to month, and you can cancel anytime. Your plan runs through the end of the month you've paid for.</p></details>
-<details><summary>Can you get me to the top of Google?</summary><p>Nobody can honestly promise that. What we do is set up your site and listing the right way and keep them active, which gives you the best shot at showing up when people nearby search for what you do.</p></details>
-<details><summary>What's not included?</summary><p>Your domain name (about $15 to $25 a year), online stores, booking systems and paid ads are not part of these plans. Ask us and we'll quote extras separately.</p></details>
-</div>
-</div>
-</section>
-
-<section id="dev" class="sand" style="padding:56px 0">
-<div class="wrap stack" style="gap:16px">
-<h2 style="font-size:26px">About the dev</h2>
-<p class="lead">Curious who builds your site, or want to see more of my work? Take a look at my developer portfolio.</p>
-<div class="row"><a class="btn btn-o" href="https://kozvrt.github.io" target="_blank" rel="noopener">Want to see more of my work? View my developer portfolio</a></div>
-</div>
-</section>
-
-<section id="contact" class="dark sec">
-<div class="wrap contact">
-<div class="stack" style="gap:18px">
-<h2>Get a free homepage mockup</h2>
-<p style="font-size:18px">Tell us a little about your business and we'll send you a preview of your new homepage within 2 business days. Free, no obligation.</p>
-<div class="links">
-<a href="mailto:Kozvrt@gmail.com?subject=Free%20homepage%20mockup">Email: Kozvrt@gmail.com</a>
-</div>
-<p>Email or the form is the fastest way to reach us. We reply within 1 business day.</p>
-<p>We work with businesses everywhere, 100% online.</p>
-</div>
-<form id="lead" action="https://formsubmit.co/Kozvrt@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="New free mockup request from the website">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
-<input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="fields">
-<div class="f"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-<div class="f"><label for="f-biz">Business name</label><input id="f-biz" name="business" type="text" autocomplete="organization" required></div>
-<div class="f"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
-<div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-</div>
-<fieldset><legend style="margin-right:8px;float:left;line-height:44px">Reply by</legend>
-<label><input type="radio" name="reply_by" value="Text" checked> Text</label>
-<label><input type="radio" name="reply_by" value="Email"> Email</label>
-</fieldset>
-<div class="f"><label for="f-site">Current website, if you have one</label><input id="f-site" name="current_website" type="text" inputmode="url"></div>
-<div class="f"><label for="f-msg">What does your business do?</label><textarea id="f-msg" name="message" rows="4" required></textarea></div>
-<button class="btn btn-p" type="submit">Request my free mockup</button>
-<p id="status" role="status" aria-live="polite"></p>
-<p class="small">We only use your details to reply to you. No spam, ever.</p>
-</form>
-</div>
-</section>
+<header class="topbar"><div class="in"><a class="brand" href="#home">Mügo</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main"><a href="#tools">Tools</a><a href="#services">Services</a><a href="#key">Get a key</a><a href="#download">Downloads</a><a href="#contact">Contact</a><a href="https://kozvrt.github.io" rel="noopener">Dev Portfolio</a></nav></div></header>
+<main>
+<section id="home" class="v"><div class="hero"><div class="in">
+<div class="say"><div><h1>Software that works for you</h1><p>Software and Services by Kozvrt, all under one roof.</p></div>
+<div class="go"><a class="btn" href="#tools">See the tools</a><a class="btn line" href="#services">See the services</a></div></div>
+<svg class="word" id="word" viewBox="0 -78 1066 440" role="img" aria-label="Mügo. The two dots of the ü are eyes that follow you."><path d="M40 230V8L140 156L240 8V230"/><path d="M334 62V146a84 84 0 0 0 168 0V62"/><circle class="o" cx="680" cy="146" r="84"/><path d="M764 62V236a84 84 0 0 1-160 36"/><circle class="o" cx="942" cy="146" r="84"/>
+<g><circle class="eye" cx="370" cy="-26" r="40"/><circle class="pup" cx="370" cy="-26" r="19"/><rect class="lid" x="328" y="-68" width="84" height="84"/></g>
+<g><circle class="eye" cx="466" cy="-26" r="40"/><circle class="pup" cx="466" cy="-26" r="19"/><rect class="lid" x="424" y="-68" width="84" height="84"/></g></svg></div></div>
+<div class="in"><div class="hd"><h2>Tools</h2><a href="#tools">All tools</a></div><div class="cards"><a class="c" href="#gozu" style="--c:#3ee0a0"><h3>GOZU</h3><span class="bd inv"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Invite only testing</span><p>Your own AI, on your own PC.</p><span class="more">See it</span></a><a class="c" href="#spit" style="--c:#e3bd6a"><h3>SP!T</h3><span class="bd inv"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Invite only testing</span><p>Record, tune and mix vocals in your browser.</p><span class="more">See it</span></a><a class="c" href="#gameforce" style="--c:#c5f04a"><h3>Gameforce</h3><span class="bd inv"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Invite only testing</span><p>Gets your PC ready for the game.</p><span class="more">See it</span></a></div>
+<div class="hd"><h2>Services</h2><a href="#services">All services</a></div><div class="cards four"><a class="c" href="#stratlog" style="--c:#ff6464"><h3>Stratlog</h3><span class="bd live">Up and running</span><p>A Discord community for Marvel Rivals players, with your stats built in.</p><span class="more">See it</span></a><a class="c" href="#studio" style="--c:#ff9a5c"><h3>Websites, design and video</h3><span class="bd live">Taking clients</span><p>Your small business online, live in about a week.</p><span class="more">See it</span></a><a class="c" href="#discord-builds" style="--c:#8fa2ff"><h3>Discord server builds</h3><span class="bd live">Taking clients</span><p>A Discord server planned, built and handed over.</p><span class="more">See it</span></a><a class="c" href="#lustre" style="--c:#e8c4a0"><h3>Lustre Noir</h3><span class="bd soon">Demo on request</span><p>3D nail try-on and booking for salons.</p><span class="more">See it</span></a></div>
+<div class="hd"><h2>Coming soon</h2></div><p class="chips"><a href="#repulse">RëPulse</a><a href="#pdf-editor">PDF Editor</a><a href="#fold">FOLD</a><a href="#ourway">ourway</a><a href="#claim-check">Claim Check</a><a href="#phone-cleanup">Phone clean-up</a><a href="#blvst">Blvst</a><a href="#candyshop">Candyshop</a></p></div>
+<div class="passband"><div class="in two"><div><h2>One key opens your tools</h2><p>Mügo Pass is how testers get in. Your key works for the tools it was made for, on your device.</p>
+<div class="go"><a class="btn dark" href="#key">Get a key</a><a class="btn line" href="#download">Downloads</a></div></div><svg class="pcard" viewBox="0 0 520 320" role="img" aria-label="A Mügo Pass card with a sample key"><rect width="520" height="320" rx="30" fill="#17191c"/><path d="M0 230h520v60a30 30 0 0 1-30 30H30a30 30 0 0 1-30-30z" fill="#202327"/><g transform="translate(34 58) scale(.2)" fill="none" stroke="#7cc8f5" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"><path d="M40 230V8L140 156L240 8V230M334 62V146a84 84 0 0 0 168 0V62M764 62V236a84 84 0 0 1-160 36"/><circle cx="680" cy="146" r="84"/><circle cx="942" cy="146" r="84"/><g fill="#7cc8f5" stroke="none"><circle cx="370" cy="-26" r="36"/><circle cx="466" cy="-26" r="36"/></g></g><text x="40" y="188" fill="#eef2f4" font-family="ui-monospace,Consolas,monospace" font-size="29" letter-spacing="1">MUGO-GOZU-XXXX-XXXX</text><text x="40" y="283" fill="#a9b2b9" font-family="Onest,sans-serif" font-size="19">Sample key</text><g><circle cx="376" cy="276" r="15" fill="#3ee0a0"/><circle cx="412" cy="276" r="15" fill="#e3bd6a"/><circle cx="448" cy="276" r="15" fill="#c5f04a"/><circle cx="484" cy="276" r="15" fill="#ff6464"/></g></svg></div></div></section>
+<section id="tools" class="v"><div class="in head"><h1>Tools</h1><p class="lead">Programs you run yourself, on your PC, your phone or in your browser.</p></div><div class="in"><h2>Available now</h2><div class="cards"><a class="c" href="#gozu" style="--c:#3ee0a0"><h3>GOZU</h3><span class="bd inv"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Invite only testing</span><p>Your own AI, on your own PC.</p><span class="more">See it</span></a><a class="c" href="#spit" style="--c:#e3bd6a"><h3>SP!T</h3><span class="bd inv"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Invite only testing</span><p>Record, tune and mix vocals in your browser.</p><span class="more">See it</span></a><a class="c" href="#gameforce" style="--c:#c5f04a"><h3>Gameforce</h3><span class="bd inv"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Invite only testing</span><p>Gets your PC ready for the game.</p><span class="more">See it</span></a></div><h2>Coming soon</h2><div class="cards small"><a class="c" href="#repulse" style="--c:#7cc8f5"><h3>RëPulse</h3><span class="bd soon">Coming soon</span><p>PC privacy.</p><span class="more">What is coming</span></a><a class="c" href="#pdf-editor" style="--c:#7cc8f5"><h3>PDF Editor</h3><span class="bd soon">Coming soon</span><p>Edit PDFs on your PC, offline.</p><span class="more">What is coming</span></a><a class="c" href="#fold" style="--c:#7cc8f5"><h3>FOLD</h3><span class="bd soon">Coming soon</span><p>Merge documents and code into one clean result.</p><span class="more">What is coming</span></a><a class="c" href="#ourway" style="--c:#7cc8f5"><h3>ourway</h3><span class="bd soon">Coming soon</span><p>A private navigation app for two people.</p><span class="more">What is coming</span></a><a class="c" href="#claim-check" style="--c:#7cc8f5"><h3>Claim Check</h3><span class="bd soon">Coming soon</span><p>Checks the claims in a video, a post or a recording.</p><span class="more">What is coming</span></a><a class="c" href="#phone-cleanup" style="--c:#7cc8f5"><h3>Phone clean-up</h3><span class="bd soon">Coming soon</span><p>Frees space on an Android phone.</p><span class="more">What is coming</span></a></div></div></section>
+<section id="services" class="v"><div class="in head"><h1>Services</h1><p class="lead">Things we run or do for you. Nothing to install.</p></div><div class="in"><h2>Available now</h2><div class="cards"><a class="c" href="#stratlog" style="--c:#ff6464"><h3>Stratlog</h3><span class="bd live">Up and running</span><p>A Discord community for Marvel Rivals players, with your stats built in.</p><span class="more">See it</span></a><a class="c" href="#studio" style="--c:#ff9a5c"><h3>Websites, design and video</h3><span class="bd live">Taking clients</span><p>Your small business online, live in about a week.</p><span class="more">See it</span></a><a class="c" href="#discord-builds" style="--c:#8fa2ff"><h3>Discord server builds</h3><span class="bd live">Taking clients</span><p>A Discord server planned, built and handed over.</p><span class="more">See it</span></a><a class="c" href="#lustre" style="--c:#e8c4a0"><h3>Lustre Noir</h3><span class="bd soon">Demo on request</span><p>3D nail try-on and booking for salons.</p><span class="more">See it</span></a></div><h2>Coming soon</h2><div class="cards small"><a class="c" href="#blvst" style="--c:#7cc8f5"><h3>Blvst</h3><span class="bd soon">Coming soon</span><p>Your own private phone line.</p><span class="more">What is coming</span></a><a class="c" href="#candyshop" style="--c:#7cc8f5"><h3>Candyshop</h3><span class="bd soon">In testing, coming soon</span><p>A social platform.</p><span class="more">What is coming</span></a></div></div></section>
+<section id="key" class="v"><div class="passband"><div class="in two"><div><h1>Get a key</h1>
+<p class="lead">Tools in testing open with a Mügo Pass key. It is free to ask.</p>
+<ol class="steps"><li>Write to us. Say which tool you want to try and what you would use it for.</li><li>If there is room in the test, you get a key by email. It looks like the one on this card.</li>
+<li>Enter the key on the Downloads page to get the program, then once more when the program asks.</li></ol>
+<div class="go"><a class="btn dark" href="mailto:kozvrt@gmail.com?subject=M%C3%BCgo%20Pass%20key&body=Tool%20I%20want%20to%20try%3A%0AWhat%20I%20would%20use%20it%20for%3A%0AMy%20device%20%28Windows%20PC%2C%20phone%29%3A%0A">Ask for a key</a><a class="btn line" href="#download">I have a key</a></div>
+<p class="mail">Or write to kozvrt@gmail.com</p></div><svg class="pcard" viewBox="0 0 520 320" role="img" aria-label="A Mügo Pass card with a sample key"><rect width="520" height="320" rx="30" fill="#17191c"/><path d="M0 230h520v60a30 30 0 0 1-30 30H30a30 30 0 0 1-30-30z" fill="#202327"/><g transform="translate(34 58) scale(.2)" fill="none" stroke="#7cc8f5" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"><path d="M40 230V8L140 156L240 8V230M334 62V146a84 84 0 0 0 168 0V62M764 62V236a84 84 0 0 1-160 36"/><circle cx="680" cy="146" r="84"/><circle cx="942" cy="146" r="84"/><g fill="#7cc8f5" stroke="none"><circle cx="370" cy="-26" r="36"/><circle cx="466" cy="-26" r="36"/></g></g><text x="40" y="188" fill="#eef2f4" font-family="ui-monospace,Consolas,monospace" font-size="29" letter-spacing="1">MUGO-GOZU-XXXX-XXXX</text><text x="40" y="283" fill="#a9b2b9" font-family="Onest,sans-serif" font-size="19">Sample key</text><g><circle cx="376" cy="276" r="15" fill="#3ee0a0"/><circle cx="412" cy="276" r="15" fill="#e3bd6a"/><circle cx="448" cy="276" r="15" fill="#c5f04a"/><circle cx="484" cy="276" r="15" fill="#ff6464"/></g></svg></div></div>
+<div class="in"><h2>Good to know</h2><dl class="needs wide"><div><dt>One key, your tools</dt><dd>A key can open one tool or several. It says which ones.</dd></div>
+<div><dt>Your device</dt><dd>A key is tied to the device you first use it on.</dd></div><div><dt>Testing ends</dt><dd>Keys for a test can have an end date. We tell you before it comes.</dd></div>
+<div><dt>Keep it to yourself</dt><dd>A shared key stops working.</dd></div></dl></div></section>
+<section id="download" class="v"><div class="in head"><h1>Downloads</h1><p class="lead">Enter your Mügo Pass key to see the downloads it opens.</p>
+<form id="keyform" class="keyform"><label for="keyin">Your key</label><div><input id="keyin" name="key" autocomplete="off" spellcheck="false" placeholder="MUGO-XXXX-XXXX-XXXX" required>
+<button class="btn" type="submit">Show my downloads</button></div><p id="keymsg" role="status"></p></form></div>
+<div class="in"><h2>What is here</h2><div class="dls"><div style="--c:#3ee0a0"><b>GOZU for Windows</b><span>Zip file, about 7 MB. The installer downloads the rest.</span><em><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Opens with your key</em></div><div style="--c:#e3bd6a"><b>SP!T for Windows</b><span>The studio as a Windows program. Same key as in the browser.</span><em><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Opens with your key</em></div><div style="--c:#c5f04a"><b>Gameforce for Windows</b><span>One small program.</span><em><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Opens with your key</em></div></div>
+<p class="note">SP!T also runs in the browser with the same key, with nothing to download. Stratlog and the services need no download. No key yet? <a href="#key">Get a key</a>.</p></div></section>
+<section id="contact" class="v"><div class="in head"><h1>Contact</h1><p class="lead">One address for everything. Write to <a href="mailto:kozvrt@gmail.com">kozvrt@gmail.com</a> and you get an answer within 1 business day.</p></div>
+<div class="in"><div class="cards four why"><a class="c" href="mailto:kozvrt@gmail.com?subject=M%C3%BCgo%20Pass%20key"><h3>A key</h3><p>Ask to test a tool.</p><span class="more">Write</span></a>
+<a class="c" href="mailto:kozvrt@gmail.com?subject=Help%20with%20a%20M%C3%BCgo%20tool&body=Tool%3A%0AWhat%20happened%3A%0A"><h3>Help</h3><p>Something is not working.</p><span class="more">Write</span></a>
+<a class="c" href="mailto:kozvrt@gmail.com?subject=Quote%20for%20a%20service"><h3>A quote</h3><p>A website, design, video or a Discord server.</p><span class="more">Write</span></a>
+<a class="c" href="https://discord.gg/uPTWWZDxQE" rel="noopener"><h3>Stratlog</h3><p>Questions about the community are answered in the Discord.</p><span class="more">Join</span></a></div></div></section>
+<section id="gozu" class="v prod" data-nav="tools" style="--c:#3ee0a0"><div class="in top"><div><a class="back" href="#tools">Tools</a><h1>GOZU</h1><span class="bd inv"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Invite only testing</span><p class="lead">Your own AI, on your own PC.</p><p>GOZU is an assistant that lives on your computer. It chats, remembers what you tell it, reads your files, searches the web, talks, and runs bots that work for you. It answers with a free AI model on your PC. Online models are optional and use your own account.</p><div class="go"><a class="btn pc" href="#key">Ask for a key</a><a class="btn line pc" href="#download">Download</a></div><p class="works">For: Windows PC. Open it from your phone or any browser.</p></div><div class="shot"><img src="img/gozu-home.webp" width="1440" height="900" alt="GOZU&#x27;s home screen: your bots on the left, a greeting and the message box in the middle"></div></div><div class="in"><h2>What it can do</h2><div class="feat"><div class="shot"><img src="img/gozu-bot.webp" width="1440" height="900" alt="A chat with a bot named Clip Scout, with your contacts on the right"></div><div><h3>A crew of bots</h3><p>Make a bot for each job. Every bot has its own chats, memory, rules and schedule. Nothing is posted, sent or spent until you say yes.</p></div></div><div class="feat"><div class="shot"><img src="img/gozu-people.webp" width="1440" height="900" alt="The People page: contacts on the left, a chat with a shared file on the right"></div><div><h3>Your people</h3><p>Pair with the people you choose. Chat, send files, hear each other&#x27;s song of the day, share a screen, or help on their PC when they let you.</p></div></div><div class="feat"><div class="shot"><img src="img/gozu-calls.webp" width="1440" height="900" alt="The Calls page with incoming, outgoing and missed calls"></div><div><h3>Calls</h3><p>Voice and video calls with one person or a group, with a list of calls you made, took and missed.</p></div></div><div class="feat"><div class="shot"><img src="img/gozu-phone.webp" width="780" height="1600" alt="GOZU on a phone: bots as round faces, recent chats underneath" class=ph></div><div><h3>On your phone</h3><p>Your GOZU stays on your PC. Your phone opens it from anywhere over your own private network.</p></div></div><div class="also"><h3>Also inside</h3><ul><li>A vault for your logins</li><li>Game Boost while you play</li><li>Themes and voices</li><li>Hands-free talking</li><li>Reads documents, pictures and video</li></ul></div></div><div class="band"><div class="in start"><div><h2>How to start</h2><ol><li>Right-click the zip you downloaded, choose Properties, tick Unblock if it is there, and press OK. Then extract it.</li><li>Double-click install.bat. If Windows says it protected your PC, press More info, then Run anyway.</li><li>Pick where GOZU should live. It downloads several GB, so give it 15 to 60 minutes.</li><li>Open GOZU from your desktop. Type your name, choose a master password and write it down. Nobody can open your GOZU without it.</li></ol><div class="dl"><div><b>GOZU for Windows</b><span>Zip file, about 7 MB. The installer downloads the rest. Opens with your key.</span></div><a class="btn" href="#download">Go to Downloads</a></div></div><div><h2>What you need</h2><dl class="needs"><div><dt>System</dt><dd>Windows 11</dd></div><div><dt>Memory</dt><dd>16 GB or more</dd></div><div><dt>Free space</dt><dd>25 GB</dd></div><div><dt>Internet</dt><dd>Needed for the install</dd></div><div><dt>Graphics card</dt><dd>NVIDIA with 6 GB or more makes it quick. Without one it works, with a smaller and slower model.</dd></div><div><dt>Phone</dt><dd>Android app, or the browser on any phone</dd></div></dl></div></div></div><div class="in ask"><h2>Questions about GOZU?</h2><a class="btn line" href="#contact">Contact us</a></div></section><section id="spit" class="v prod" data-nav="tools" style="--c:#e3bd6a"><div class="in top"><div><a class="back" href="#tools">Tools</a><h1>SP!T</h1><span class="bd inv"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Invite only testing</span><p class="lead">Record, tune and mix vocals in your browser.</p><p>SP!T is a vocal studio. Bring a beat, record your takes, keep the best parts, tune them, add effects and export the finished song. Use it in your browser or as a Windows program, with the same key.</p><div class="go"><a class="btn pc" href="#key">Ask for a key</a><a class="btn line pc" href="#download">Download</a></div><p class="works">For: Any browser on a phone or computer, or the Windows program.</p></div><div class="shot"><img src="img/spit-studio.webp" width="1280" height="760" alt="SP!T&#x27;s studio: a beat and a vocal take on two tracks, with the tuning controls underneath"></div></div><div class="in"><h2>What it can do</h2><div class="feat"><div class="shot"><img src="img/spit-studio.webp" width="1280" height="760" alt="A beat and a vocal take lined up on the timeline"></div><div><h3>Record over your beat</h3><p>Drop in an MP3 or WAV. Loop a part, record take after take, and keep the best pieces of each.</p></div></div><div class="feat"><div class="shot"><img src="img/spit-phone.webp" width="375" height="812" alt="SP!T on a phone with Play, Record in Booth, Split, Delete and Loop buttons" class=ph></div><div><h3>The whole studio on your phone</h3><p>Record in the Booth and edit with your thumb: split, move, add and delete tracks.</p></div></div><div class="also"><h3>Also inside</h3><ul><li>Tuning that follows the key of your beat</li><li>Vocal styles and effects</li><li>A pad for your lyrics</li><li>A vocal remover</li><li>Mix and master</li><li>Export as WAV, MP3 or separate tracks</li><li>One key for browser and Windows</li></ul></div></div><div class="band"><div class="in start"><div><h2>How to start</h2><ol><li>In the browser: open SP!T in Chrome, Edge or Safari and enter your key. Allow the microphone when the browser asks.</li><li>On Windows: download SP!T with your key, open it and enter the same key.</li><li>On a phone, add SP!T to your Home Screen so it opens like an app.</li><li>Press Demo to try it with a sample beat and vocal.</li></ol><div class="dl"><div><b>SP!T for Windows</b><span>The studio as a Windows program. Same key as in the browser. Opens with your key.</span></div><a class="btn" href="#download">Go to Downloads</a></div></div><div><h2>What you need</h2><dl class="needs"><div><dt>Device</dt><dd>A phone or computer from the last few years</dd></div><div><dt>Browser</dt><dd>Chrome, Edge or Safari, up to date</dd></div><div><dt>Windows program</dt><dd>Windows 10 or 11. Also works with audio interfaces.</dd></div><div><dt>Microphone</dt><dd>Built in, or your own</dd></div><div><dt>Headphones</dt><dd>So the beat is not recorded again</dd></div><div><dt>Your sessions</dt><dd>In the browser a session is kept in that browser only, and only for a while. Export your song or save the session file to keep it. The Windows program saves to your PC.</dd></div><div><dt>One key</dt><dd>The same key works in the browser and in the Windows program</dd></div></dl></div></div></div><div class="in ask"><h2>Questions about SP!T?</h2><a class="btn line" href="#contact">Contact us</a></div></section><section id="gameforce" class="v prod" data-nav="tools" style="--c:#c5f04a"><div class="in top"><div><a class="back" href="#tools">Tools</a><h1>Gameforce</h1><span class="bd inv"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Invite only testing</span><p class="lead">Gets your PC ready for the game.</p><p>Gameforce makes a Windows PC faster before, during and after gaming. It checks first and changes nothing. Then you decide what it may do, and everything can be put back.</p><div class="go"><a class="btn pc" href="#key">Ask for a key</a><a class="btn line pc" href="#download">Download</a></div><p class="works">For: Windows PC.</p></div><div class="shot"><svg viewBox="0 0 640 400" role="img" aria-label="A dial with three strengths: Balanced, Performance and Max. The needle points at Max.">
+<rect width="640" height="400" fill="#1b2014"/>
+<path d="M150 280A170 170 0 0 1 235 133" fill="none" stroke="#3d4a22" stroke-width="34" stroke-linecap="round"/>
+<path d="M270 117A170 170 0 0 1 370 117" fill="none" stroke="#6f8a2b" stroke-width="34" stroke-linecap="round"/>
+<path d="M405 133A170 170 0 0 1 490 280" fill="none" stroke="#c5f04a" stroke-width="34" stroke-linecap="round"/>
+<path d="M320 280L436 182" stroke="#eef2f4" stroke-width="12" stroke-linecap="round"/><circle cx="320" cy="280" r="22" fill="#eef2f4"/>
+<g font-family="Onest,Segoe UI,sans-serif" font-size="19" font-weight="700" text-anchor="middle"><text x="118" y="334" fill="#93a56a">Balanced</text><text x="320" y="72" fill="#b4cf63">Performance</text><text x="522" y="334" fill="#c5f04a">Max</text></g></svg><span class=ex>Example</span></div></div><div class="in"><h2>What it can do</h2><div class="feat"><div class="shot"><svg viewBox="0 0 640 400" role="img" aria-label="Example of a check: an old graphics driver, weak Wi-Fi and 14 start-up programs are pointed out"><rect width="640" height="400" fill="#1b2014"/><text x="44" y="62" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="22" font-weight="700">Check this PC</text><rect x="36" y="92" width="568" height="46" rx="12" fill="#262d1b"/><text x="58" y="122" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">Graphics driver</text><text x="584" y="122" text-anchor="end" fill="#c5f04a" font-family="Onest,Segoe UI,sans-serif" font-size="17" font-weight="700">5 months old</text><rect x="36" y="150" width="568" height="46" rx="12" fill="#262d1b"/><text x="58" y="180" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">Wi-Fi</text><text x="584" y="180" text-anchor="end" fill="#c5f04a" font-family="Onest,Segoe UI,sans-serif" font-size="17" font-weight="700">Weak signal</text><rect x="36" y="208" width="568" height="46" rx="12" fill="#262d1b"/><text x="58" y="238" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">Start-up programs</text><text x="584" y="238" text-anchor="end" fill="#c5f04a" font-family="Onest,Segoe UI,sans-serif" font-size="17" font-weight="700">14 switched on</text><rect x="36" y="266" width="568" height="46" rx="12" fill="#262d1b"/><text x="58" y="296" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">Power plan</text><text x="584" y="296" text-anchor="end" fill="#9aa3a8" font-family="Onest,Segoe UI,sans-serif" font-size="17" font-weight="700">Balanced</text><rect x="36" y="324" width="568" height="46" rx="12" fill="#262d1b"/><text x="58" y="354" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">Games found</text><text x="584" y="354" text-anchor="end" fill="#9aa3a8" font-family="Onest,Segoe UI,sans-serif" font-size="17" font-weight="700">6</text></svg><span class=ex>Example</span></div><div><h3>Check this PC</h3><p>Gameforce reads your specs, drivers, Wi-Fi, games and start-up programs. It changes nothing. You see what holds your PC back.</p></div></div><div class="feat"><div class="shot"><svg viewBox="0 0 640 400" role="img" aria-label="A dial with three strengths: Balanced, Performance and Max. The needle points at Max.">
+<rect width="640" height="400" fill="#1b2014"/>
+<path d="M150 280A170 170 0 0 1 235 133" fill="none" stroke="#3d4a22" stroke-width="34" stroke-linecap="round"/>
+<path d="M270 117A170 170 0 0 1 370 117" fill="none" stroke="#6f8a2b" stroke-width="34" stroke-linecap="round"/>
+<path d="M405 133A170 170 0 0 1 490 280" fill="none" stroke="#c5f04a" stroke-width="34" stroke-linecap="round"/>
+<path d="M320 280L436 182" stroke="#eef2f4" stroke-width="12" stroke-linecap="round"/><circle cx="320" cy="280" r="22" fill="#eef2f4"/>
+<g font-family="Onest,Segoe UI,sans-serif" font-size="19" font-weight="700" text-anchor="middle"><text x="118" y="334" fill="#93a56a">Balanced</text><text x="320" y="72" fill="#b4cf63">Performance</text><text x="522" y="334" fill="#c5f04a">Max</text></g></svg><span class=ex>Example</span></div><div><h3>Boost while you play</h3><p>Three strengths: Balanced, Performance and Max. Other apps are turned down while you play. Everything goes back when you turn it off or the game closes.</p></div></div><div class="feat"><div class="shot"><svg viewBox="0 0 640 400" role="img" aria-label="Example list of fixes, each with its own switch"><rect width="640" height="400" fill="#1b2014"/><text x="44" y="62" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="22" font-weight="700">Lasting fixes</text><rect x="36" y="92" width="568" height="46" rx="12" fill="#262d1b"/><text x="58" y="122" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">Game Mode</text><rect x="536" y="103" width="48" height="24" rx="12" fill="#c5f04a"/><circle cx="572" cy="115" r="9" fill="#101214"/><rect x="36" y="150" width="568" height="46" rx="12" fill="#262d1b"/><text x="58" y="180" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">Faster start-up</text><rect x="536" y="161" width="48" height="24" rx="12" fill="#c5f04a"/><circle cx="572" cy="173" r="9" fill="#101214"/><rect x="36" y="208" width="568" height="46" rx="12" fill="#262d1b"/><text x="58" y="238" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">Background apps</text><rect x="536" y="219" width="48" height="24" rx="12" fill="#4a5055"/><circle cx="548" cy="231" r="9" fill="#101214"/><rect x="36" y="266" width="568" height="46" rx="12" fill="#262d1b"/><text x="58" y="296" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">Mouse precision</text><rect x="536" y="277" width="48" height="24" rx="12" fill="#c5f04a"/><circle cx="572" cy="289" r="9" fill="#101214"/><rect x="36" y="324" width="568" height="46" rx="12" fill="#262d1b"/><text x="58" y="354" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">Network settings for games</text><rect x="536" y="335" width="48" height="24" rx="12" fill="#4a5055"/><circle cx="548" cy="347" r="9" fill="#101214"/></svg><span class=ex>Example</span></div><div><h3>Lasting fixes, each with an undo</h3><p>Switch fixes on one at a time. One button puts every change back to how it was.</p></div></div><div class="also"><h3>Also inside</h3><ul><li>A plan written for your exact PC</li><li>Keeps the PC awake during long downloads</li><li>Finds what is using your PC right now</li><li>Works with GOZU, if you allow it</li></ul></div></div><div class="band"><div class="in start"><div><h2>How to start</h2><ol><li>Download Gameforce with your key and open it.</li><li>Type your invite code once. It ties this copy to this PC.</li><li>Press Check this PC. Nothing is changed yet.</li><li>Choose a boost before you play, or switch on the fixes you want.</li></ol><div class="dl"><div><b>Gameforce for Windows</b><span>One small program. Opens with your key.</span></div><a class="btn" href="#download">Go to Downloads</a></div></div><div><h2>What you need</h2><dl class="needs"><div><dt>System</dt><dd>Windows 11</dd></div><div><dt>Install</dt><dd>One small program. No setup.</dd></div><div><dt>Internet</dt><dd>Needed once, for your code</dd></div></dl></div></div></div><div class="in ask"><h2>Questions about Gameforce?</h2><a class="btn line" href="#contact">Contact us</a></div></section><section id="repulse" class="v prod" data-nav="tools" style="--c:#7cc8f5"><div class="in top one"><a class="back" href="#tools">Tools</a><h1>RëPulse</h1><span class="bd soon">Coming soon</span><p class="lead">PC privacy.</p><ul class="will"><li>Privacy for your Windows PC, in one place</li><li>Clear switches in plain words</li><li>Opens with your Mügo Pass key</li></ul><p class="works">For: Windows PC.</p><div class="go"><a class="btn" href="mailto:kozvrt@gmail.com?subject=Tell%20me%20when%20R%C3%ABPulse%20is%20ready">Tell me when it is ready</a><a class="btn line" href="#tools">Back to tools</a></div></div></section><section id="pdf-editor" class="v prod" data-nav="tools" style="--c:#7cc8f5"><div class="in top one"><a class="back" href="#tools">Tools</a><h1>PDF Editor</h1><span class="bd soon">Coming soon</span><p class="lead">Edit PDFs on your PC, offline.</p><ul class="will"><li>Change text and pages in a PDF</li><li>Works without internet</li><li>Nothing is uploaded anywhere</li></ul><p class="works">For: Windows PC.</p><div class="go"><a class="btn" href="mailto:kozvrt@gmail.com?subject=Tell%20me%20when%20PDF%20Editor%20is%20ready">Tell me when it is ready</a><a class="btn line" href="#tools">Back to tools</a></div></div></section><section id="fold" class="v prod" data-nav="tools" style="--c:#7cc8f5"><div class="in top one"><a class="back" href="#tools">Tools</a><h1>FOLD</h1><span class="bd soon">Coming soon</span><p class="lead">Merge documents and code into one clean result.</p><ul class="will"><li>Put up to three versions side by side</li><li>Merge old and new code, or two drafts of a document</li><li>Keep, replace or remove what they share, and save the result</li><li>Runs in your browser. Nothing is uploaded.</li></ul><p class="works">For: Any browser.</p><div class="go"><a class="btn" href="mailto:kozvrt@gmail.com?subject=Tell%20me%20when%20FOLD%20is%20ready">Tell me when it is ready</a><a class="btn line" href="#tools">Back to tools</a></div></div></section><section id="ourway" class="v prod" data-nav="tools" style="--c:#7cc8f5"><div class="in top one"><a class="back" href="#tools">Tools</a><h1>ourway</h1><span class="bd soon">Coming soon</span><p class="lead">A private navigation app for two people.</p><ul class="will"><li>Made for two people who travel together</li><li>Private: only the two of you</li></ul><p class="works">For: Phone app.</p><div class="go"><a class="btn" href="mailto:kozvrt@gmail.com?subject=Tell%20me%20when%20ourway%20is%20ready">Tell me when it is ready</a><a class="btn line" href="#tools">Back to tools</a></div></div></section><section id="claim-check" class="v prod" data-nav="tools" style="--c:#7cc8f5"><div class="in top one"><a class="back" href="#tools">Tools</a><h1>Claim Check</h1><span class="bd soon">Coming soon</span><p class="lead">Checks the claims in a video, a post or a recording.</p><ul class="will"><li>Send a link, or upload video or audio</li><li>It looks up each claim and shows where the answer comes from</li><li>You get the result as a short video you can share</li></ul><p class="works">For: Any browser.</p><div class="go"><a class="btn" href="mailto:kozvrt@gmail.com?subject=Tell%20me%20when%20Claim%20Check%20is%20ready">Tell me when it is ready</a><a class="btn line" href="#tools">Back to tools</a></div></div></section><section id="phone-cleanup" class="v prod" data-nav="tools" style="--c:#7cc8f5"><div class="in top one"><a class="back" href="#tools">Tools</a><h1>Phone clean-up</h1><span class="bd soon">Coming soon</span><p class="lead">Frees space on an Android phone.</p><ul class="will"><li>Removes apps you do not use</li><li>Clears junk and duplicate files</li><li>Shows what it found before it removes anything</li></ul><p class="works">For: Android phone.</p><div class="go"><a class="btn" href="mailto:kozvrt@gmail.com?subject=Tell%20me%20when%20Phone%20clean-up%20is%20ready">Tell me when it is ready</a><a class="btn line" href="#tools">Back to tools</a></div></div></section><section id="stratlog" class="v prod" data-nav="services" style="--c:#ff6464"><div class="in top"><div><a class="back" href="#services">Services</a><h1>Stratlog</h1><span class="bd live">Up and running</span><p class="lead">A Discord community for Marvel Rivals players, with your stats built in.</p><p>Stratlog is a relaxed place to find a squad, share clips and music, and talk about any game. Its bot pulls your Marvel Rivals stats whenever you ask. Free to join.</p><div class="go"><a class="btn pc" href="https://discord.gg/uPTWWZDxQE" rel="noopener">Join the Discord</a><a class="btn line pc" href="https://ko-fi.com/kozvrt/tiers" rel="noopener">See the plans</a></div><p class="works">For: Discord, on a phone or a computer.</p></div><div class="shot"><svg viewBox="0 0 640 400" role="img" aria-label="Example of a match card in a Discord chat">
+<rect width="640" height="400" fill="#241819"/><rect width="86" height="400" fill="#1a1112"/>
+<g fill="#ff6464"><circle cx="43" cy="56" r="22"/><circle cx="43" cy="112" r="22" opacity=".45"/><circle cx="43" cy="168" r="22" opacity=".25"/></g>
+<text x="118" y="56" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="18" font-weight="700">/card</text>
+<rect x="118" y="84" width="484" height="270" rx="16" fill="#332021"/><rect x="118" y="84" width="10" height="270" fill="#ff6464"/>
+<text x="152" y="126" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="20" font-weight="700">Quick Card: last 20 matches</text>
+<g font-family="Onest,Segoe UI,sans-serif" font-size="16" fill="#d9c9c9"><text x="152" y="172">Wins</text><text x="152" y="222">Accuracy</text><text x="152" y="272">Healing</text><text x="152" y="322">Final hits</text></g>
+<g fill="#5e3636"><rect x="260" y="158" width="310" height="16" rx="8"/><rect x="260" y="208" width="310" height="16" rx="8"/><rect x="260" y="258" width="310" height="16" rx="8"/><rect x="260" y="308" width="310" height="16" rx="8"/></g>
+<g fill="#ff6464"><rect x="260" y="158" width="190" height="16" rx="8"/><rect x="260" y="208" width="130" height="16" rx="8"/><rect x="260" y="258" width="250" height="16" rx="8"/><rect x="260" y="308" width="160" height="16" rx="8"/></g></svg><span class=ex>Example</span></div></div><div class="in"><h2>What it can do</h2><div class="feat"><div class="shot"><svg viewBox="0 0 640 400" role="img" aria-label="Example of a match card in a Discord chat">
+<rect width="640" height="400" fill="#241819"/><rect width="86" height="400" fill="#1a1112"/>
+<g fill="#ff6464"><circle cx="43" cy="56" r="22"/><circle cx="43" cy="112" r="22" opacity=".45"/><circle cx="43" cy="168" r="22" opacity=".25"/></g>
+<text x="118" y="56" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="18" font-weight="700">/card</text>
+<rect x="118" y="84" width="484" height="270" rx="16" fill="#332021"/><rect x="118" y="84" width="10" height="270" fill="#ff6464"/>
+<text x="152" y="126" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="20" font-weight="700">Quick Card: last 20 matches</text>
+<g font-family="Onest,Segoe UI,sans-serif" font-size="16" fill="#d9c9c9"><text x="152" y="172">Wins</text><text x="152" y="222">Accuracy</text><text x="152" y="272">Healing</text><text x="152" y="322">Final hits</text></g>
+<g fill="#5e3636"><rect x="260" y="158" width="310" height="16" rx="8"/><rect x="260" y="208" width="310" height="16" rx="8"/><rect x="260" y="258" width="310" height="16" rx="8"/><rect x="260" y="308" width="310" height="16" rx="8"/></g>
+<g fill="#ff6464"><rect x="260" y="158" width="190" height="16" rx="8"/><rect x="260" y="208" width="130" height="16" rx="8"/><rect x="260" y="258" width="250" height="16" rx="8"/><rect x="260" y="308" width="160" height="16" rx="8"/></g></svg><span class=ex>Example</span></div><div><h3>Your stats, when you ask</h3><p>Type a command and get a card with your recent matches. No website to open and nothing to install.</p></div></div><div class="feat"><div class="shot"><svg viewBox="0 0 640 400" role="img" aria-label="Example leaderboard with five players and their win rates"><rect width="640" height="400" fill="#241819"/><text x="44" y="62" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="22" font-weight="700">Top of the server this week</text><rect x="36" y="92" width="568" height="46" rx="12" fill="#332021"/><text x="58" y="122" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">1  Nightcrawl</text><text x="584" y="122" text-anchor="end" fill="#ff6464" font-family="Onest,Segoe UI,sans-serif" font-size="17" font-weight="700">71% wins</text><rect x="36" y="150" width="568" height="46" rx="12" fill="#332021"/><text x="58" y="180" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">2  Peachy</text><text x="584" y="180" text-anchor="end" fill="#ff6464" font-family="Onest,Segoe UI,sans-serif" font-size="17" font-weight="700">66% wins</text><rect x="36" y="208" width="568" height="46" rx="12" fill="#332021"/><text x="58" y="238" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">3  Luna_Main</text><text x="584" y="238" text-anchor="end" fill="#ff6464" font-family="Onest,Segoe UI,sans-serif" font-size="17" font-weight="700">64% wins</text><rect x="36" y="266" width="568" height="46" rx="12" fill="#332021"/><text x="58" y="296" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">4  Tanko</text><text x="584" y="296" text-anchor="end" fill="#9aa3a8" font-family="Onest,Segoe UI,sans-serif" font-size="17" font-weight="700">61% wins</text><rect x="36" y="324" width="568" height="46" rx="12" fill="#332021"/><text x="58" y="354" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="17">5  Rivvy</text><text x="584" y="354" text-anchor="end" fill="#9aa3a8" font-family="Onest,Segoe UI,sans-serif" font-size="17" font-weight="700">58% wins</text></svg><span class=ex>Example</span></div><div><h3>Leaderboards and a weekly report</h3><p>See who is on a run this week. Paid plans add a report in your messages and more.</p></div></div><div class="also"><h3>Also inside</h3><ul><li>A place to find teammates</li><li>Clips and music channels</li><li>Paid plans for more stats</li></ul></div></div><div class="band"><div class="in start"><div><h2>How to start</h2><ol><li>Press Join the Discord. Make a free Discord account if you do not have one.</li><li>Read the welcome and pick your roles.</li><li>Link your Marvel Rivals name with the bot.</li><li>Type a slash in any stats channel to see the commands.</li></ol></div><div><h2>What you need</h2><dl class="needs"><div><dt>Account</dt><dd>A free Discord account</dd></div><div><dt>Device</dt><dd>Discord on a phone, a computer or the web</dd></div><div><dt>For stats</dt><dd>Your Marvel Rivals player name</dd></div><div><dt>Install</dt><dd>Nothing to install</dd></div></dl></div></div></div><div class="in"><p class="note">Fan-made by Kozvrt. Not affiliated with NetEase Games, Marvel, or Disney.</p></div><div class="in ask"><h2>Questions about Stratlog?</h2><a class="btn line" href="#contact">Contact us</a></div></section><section id="studio" class="v prod" data-nav="services" style="--c:#ff9a5c"><div class="in top"><div><a class="back" href="#services">Services</a><h1>Websites, design and video</h1><span class="bd live">Taking clients</span><p class="lead">Your small business online, live in about a week.</p><p>We build your website, set up your Google listing, and keep both up to date every month. We also make logos, graphics and short videos. You see your home page before you pay.</p><div class="go"><a class="btn pc" href="mailto:kozvrt@gmail.com?subject=Free%20home%20page%20preview&amp;body=My%20business%3A%0AWhat%20we%20do%3A%0ATown%3A%0A">Get a free home page preview</a></div><p class="works">For: Any small business, anywhere.</p></div><div class="shot"><svg viewBox="0 0 640 400" role="img" aria-label="Example of a small business home page: Sample Landscaping Co.">
+<rect width="640" height="400" fill="#2b2019"/><rect x="40" y="36" width="560" height="340" rx="16" fill="#fbf7f1"/>
+<rect x="40" y="36" width="560" height="38" rx="16" fill="#eadfD2"/><rect x="40" y="58" width="560" height="16" fill="#eadfd2"/>
+<g fill="#c9b9a6"><circle cx="64" cy="55" r="6"/><circle cx="84" cy="55" r="6"/><circle cx="104" cy="55" r="6"/></g>
+<rect x="130" y="45" width="300" height="20" rx="10" fill="#fff"/><text x="144" y="60" fill="#8a7a69" font-family="Onest,Segoe UI,sans-serif" font-size="12">yourbusiness.com</text>
+<text x="72" y="130" fill="#1d2a3a" font-family="Onest,Segoe UI,sans-serif" font-size="30" font-weight="700">Sample Landscaping Co.</text>
+<text x="72" y="162" fill="#4a5564" font-family="Onest,Segoe UI,sans-serif" font-size="16">Lawn care, cleanups and patios, done right.</text>
+<rect x="72" y="186" width="150" height="42" rx="8" fill="#ff9a5c"/><text x="147" y="213" text-anchor="middle" fill="#2b1608" font-family="Onest,Segoe UI,sans-serif" font-size="15" font-weight="700">Call for a quote</text>
+<rect x="234" y="186" width="110" height="42" rx="8" fill="none" stroke="#1d2a3a" stroke-width="2"/><text x="289" y="213" text-anchor="middle" fill="#1d2a3a" font-family="Onest,Segoe UI,sans-serif" font-size="15" font-weight="700">Our work</text>
+<g><rect x="72" y="256" width="156" height="92" rx="10" fill="#8fb98a"/><rect x="242" y="256" width="156" height="92" rx="10" fill="#6fa08f"/><rect x="412" y="256" width="156" height="92" rx="10" fill="#c9b17f"/></g>
+<path d="M72 330q40-50 78-10t78-24v52H72z" fill="#5e9a61"/><path d="M412 348l40-58 34 36 28-22 54 44z" fill="#a98f58"/><circle cx="356" cy="284" r="14" fill="#f4e3a1"/></svg><span class=ex>Example</span></div></div><div class="in"><h2>Prices</h2><div class="plans"><div><h3>Launch</h3><p class="amt"><b>$499</b> one time</p><ul><li>Website with up to 5 pages, made for phones</li><li>Contact form and tap-to-call button</li><li>Google Business Profile set up or cleaned up</li><li>2 rounds of changes before launch</li><li>First year of hosting included</li></ul></div><div><h3>Care</h3><p class="amt"><b>$99</b> a month</p><ul><li>Hosting and upkeep</li><li>Up to 5 updates a month, done within 2 business days</li><li>Replies to all your Google reviews</li><li>No contract. Cancel anytime.</li></ul></div><div><h3>Growth</h3><p class="amt"><b>$249</b> a month</p><ul><li>Everything in Care</li><li>Up to 10 updates a month</li><li>4 social posts and 2 Google posts a month</li><li>A seasonal promo page each quarter</li></ul></div></div><dl class="extras"><div><dt>Graphic design <b>from $199</b></dt><dd>Logos, brand kits, social graphics, flyers and menus.</dd></div><div><dt>Video editing <b>from $40 an edit</b></dt><dd>Short edits for Reels, TikTok and Shorts, with captions.</dd></div><div><dt>Content creation <b>from $349 a month</b></dt><dd>Posts, videos and graphics that fit your business.</dd></div><div><dt>Social media <b>from $399 a month</b></dt><dd>A plan, regular posts and steady growth.</dd></div></dl></div><div class="band"><div class="in start"><div><h2>How to start</h2><ol><li>Send a message and say what your business does. You get an answer within 1 business day.</li><li>Within 2 business days you get a preview of your new home page. It is free.</li><li>Approve it and send your photos and details. Your site goes live within 7 days.</li><li>On a monthly plan we keep it fresh: updates, review replies and posts.</li></ol></div><div><h2>What you need</h2><dl class="needs"><div><dt>To start</dt><dd>A few photos and what you offer</dd></div><div><dt>Payment</dt><dd>Half when you approve the preview, half when the site is live</dd></div><div><dt>You own it</dt><dd>Your domain name, your content and your Google listing stay yours</dd></div><div><dt>Domain name</dt><dd>About $15 to $25 a year, registered in your own name</dd></div><div><dt>Not included</dt><dd>Online stores, booking systems and paid ads. Ask for a quote.</dd></div></dl></div></div></div><div class="in"><p class="note">Launch offer: 20% off through Feb 28, 2027. Prices are starting points. No results are guaranteed.</p></div><div class="in ask"><h2>Questions about Websites, design and video?</h2><a class="btn line" href="#contact">Contact us</a></div></section><section id="discord-builds" class="v prod" data-nav="services" style="--c:#8fa2ff"><div class="in top"><div><a class="back" href="#services">Services</a><h1>Discord server builds</h1><span class="bd live">Taking clients</span><p class="lead">A Discord server planned, built and handed over.</p><p>We build new servers and fix up old ones. You get a check of what you have, a written plan, and nothing is changed until you approve it.</p><div class="go"><a class="btn pc" href="mailto:kozvrt@gmail.com?subject=Discord%20server%20build&amp;body=My%20server%20is%20for%3A%0AMembers%20now%3A%0AWhat%20I%20need%3A%0A">Ask for a quote</a></div><p class="works">For: Any Discord community.</p></div><div class="shot"><svg viewBox="0 0 640 400" role="img" aria-label="Example of a Discord server laid out in clear groups of channels">
+<rect width="640" height="400" fill="#1a1c2b"/><rect width="210" height="400" fill="#141522"/>
+<text x="24" y="44" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="18" font-weight="700">Your server</text>
+<g font-family="Onest,Segoe UI,sans-serif" font-size="14"><text x="24" y="84" fill="#8fa2ff" font-weight="700">Start here</text><text x="34" y="110" fill="#c9cdea"># welcome</text><text x="34" y="134" fill="#c9cdea"># rules</text><text x="34" y="158" fill="#c9cdea"># get-roles</text>
+<text x="24" y="196" fill="#8fa2ff" font-weight="700">Talk</text><text x="34" y="222" fill="#c9cdea"># general</text><text x="34" y="246" fill="#c9cdea"># clips</text>
+<text x="24" y="284" fill="#8fa2ff" font-weight="700">Staff</text><text x="34" y="310" fill="#c9cdea"># mod-log</text><text x="34" y="334" fill="#c9cdea"># tickets</text></g>
+<rect x="238" y="30" width="374" height="340" rx="14" fill="#23263a"/><text x="262" y="70" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="18" font-weight="700">Build plan</text>
+<g font-family="Onest,Segoe UI,sans-serif" font-size="15" fill="#c9cdea"><text x="296" y="112">Roles and who can see what</text><text x="296" y="158">Welcome and rules, with a bot</text><text x="296" y="204">Tickets for questions</text><text x="296" y="250">Safety: spam and raid guards</text><text x="296" y="296">Handoff notes for your staff</text></g>
+<g fill="none" stroke="#8fa2ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M264 106l7 7 12-14"/><path d="M264 152l7 7 12-14"/><path d="M264 198l7 7 12-14"/></g>
+<g fill="none" stroke="#565b80" stroke-width="2.5"><rect x="262" y="236" width="20" height="20" rx="5"/><rect x="262" y="282" width="20" height="20" rx="5"/></g></svg><span class=ex>Example</span></div></div><div class="in"><h2>What it can do</h2><div class="feat"><div class="shot"><svg viewBox="0 0 640 400" role="img" aria-label="Example of a Discord server laid out in clear groups of channels">
+<rect width="640" height="400" fill="#1a1c2b"/><rect width="210" height="400" fill="#141522"/>
+<text x="24" y="44" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="18" font-weight="700">Your server</text>
+<g font-family="Onest,Segoe UI,sans-serif" font-size="14"><text x="24" y="84" fill="#8fa2ff" font-weight="700">Start here</text><text x="34" y="110" fill="#c9cdea"># welcome</text><text x="34" y="134" fill="#c9cdea"># rules</text><text x="34" y="158" fill="#c9cdea"># get-roles</text>
+<text x="24" y="196" fill="#8fa2ff" font-weight="700">Talk</text><text x="34" y="222" fill="#c9cdea"># general</text><text x="34" y="246" fill="#c9cdea"># clips</text>
+<text x="24" y="284" fill="#8fa2ff" font-weight="700">Staff</text><text x="34" y="310" fill="#c9cdea"># mod-log</text><text x="34" y="334" fill="#c9cdea"># tickets</text></g>
+<rect x="238" y="30" width="374" height="340" rx="14" fill="#23263a"/><text x="262" y="70" fill="#eef2f4" font-family="Onest,Segoe UI,sans-serif" font-size="18" font-weight="700">Build plan</text>
+<g font-family="Onest,Segoe UI,sans-serif" font-size="15" fill="#c9cdea"><text x="296" y="112">Roles and who can see what</text><text x="296" y="158">Welcome and rules, with a bot</text><text x="296" y="204">Tickets for questions</text><text x="296" y="250">Safety: spam and raid guards</text><text x="296" y="296">Handoff notes for your staff</text></g>
+<g fill="none" stroke="#8fa2ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M264 106l7 7 12-14"/><path d="M264 152l7 7 12-14"/><path d="M264 198l7 7 12-14"/></g>
+<g fill="none" stroke="#565b80" stroke-width="2.5"><rect x="262" y="236" width="20" height="20" rx="5"/><rect x="262" y="282" width="20" height="20" rx="5"/></g></svg><span class=ex>Example</span></div><div><h3>A plan before anything changes</h3><p>Roles, channels, welcome, safety and bots, written down for you to approve.</p></div></div><div class="also"><h3>Also inside</h3><ul><li>Roles and permissions that make sense</li><li>Welcome, rules and tickets</li><li>Guards against spam and raids</li><li>Notes so your staff can run it</li></ul></div></div><div class="band"><div class="in start"><div><h2>How to start</h2><ol><li>Write what your server is for and what is not working.</li><li>We check the server and send a written plan and a price.</li><li>You approve the plan. Then we build.</li><li>You get the finished server with notes for your staff.</li></ol></div><div><h2>What you need</h2><dl class="needs"><div><dt>To start</dt><dd>A Discord server, or the idea for one</dd></div><div><dt>Access</dt><dd>An invite, and a staff role when the build starts</dd></div><div><dt>Price</dt><dd>By quote, after the check</dd></div></dl></div></div></div><div class="in ask"><h2>Questions about Discord server builds?</h2><a class="btn line" href="#contact">Contact us</a></div></section><section id="lustre" class="v prod" data-nav="services" style="--c:#e8c4a0"><div class="in top"><div><a class="back" href="#services">Services</a><h1>Lustre Noir</h1><span class="bd soon">Demo on request</span><p class="lead">3D nail try-on and booking for salons.</p><p>Your customers try nail sets on a 3D hand, change shape and finish finger by finger, compare looks, and book the set they like. Online payment and sign-in for customers are still being built.</p><div class="go"><a class="btn pc" href="mailto:kozvrt@gmail.com?subject=Lustre%20Noir%20demo&amp;body=My%20salon%3A%0ATown%3A%0A">Ask for a demo</a></div><p class="works">For: Any browser, on a phone or a computer.</p></div><div class="shot"><img src="img/lustre-tryon.webp" width="1400" height="834" alt="A 3D hand with a gold nail set, with shape and finish controls and a price"></div></div><div class="in"><h2>What it can do</h2><div class="feat"><div class="shot"><img src="img/lustre-tryon.webp" width="1400" height="834" alt="The try-on studio with a 3D hand and controls for each finger"></div><div><h3>Try it on first</h3><p>A 3D hand shows every set. Customers turn it, change the shape and finish of each nail, and compare two looks.</p></div></div><div class="feat"><div class="shot"><img src="img/lustre-booking.webp" width="1440" height="834" alt="The booking screen with a list of services and prices"></div><div><h3>Then book it</h3><p>The booking covers the service, extras, the technician and the time.</p></div></div></div><div class="band"><div class="in start"><div><h2>How to start</h2><ol><li>Ask for a demo and tell us about your salon.</li><li>We set it up with your services, prices and looks.</li><li>Your customers open it from a link or from your website.</li></ol></div><div><h2>What you need</h2><dl class="needs"><div><dt>For customers</dt><dd>A phone or computer with a current browser</dd></div><div><dt>For the salon</dt><dd>Your list of services and prices</dd></div><div><dt>Install</dt><dd>Nothing to install</dd></div></dl></div></div></div><div class="in ask"><h2>Questions about Lustre Noir?</h2><a class="btn line" href="#contact">Contact us</a></div></section><section id="blvst" class="v prod" data-nav="services" style="--c:#7cc8f5"><div class="in top one"><a class="back" href="#services">Services</a><h1>Blvst</h1><span class="bd soon">Coming soon</span><p class="lead">Your own private phone line.</p><ul class="will"><li>Calls, texts and voicemail on a number of your own</li><li>A dialer and your call history</li><li>On Android and in the browser</li></ul><p class="works">For: Android and the browser.</p><div class="go"><a class="btn" href="mailto:kozvrt@gmail.com?subject=Tell%20me%20when%20Blvst%20is%20ready">Tell me when it is ready</a><a class="btn line" href="#services">Back to services</a></div></div></section><section id="candyshop" class="v prod" data-nav="services" style="--c:#7cc8f5"><div class="in top one"><a class="back" href="#services">Services</a><h1>Candyshop</h1><span class="bd soon">In testing, coming soon</span><p class="lead">A social platform.</p><ul class="will"><li>A new social platform, in testing now</li><li>More will be shown here when it opens</li></ul><p class="works">For: Any browser.</p><div class="go"><a class="btn" href="mailto:kozvrt@gmail.com?subject=Tell%20me%20when%20Candyshop%20is%20ready">Tell me when it is ready</a><a class="btn line" href="#services">Back to services</a></div></div></section>
 </main>
+<footer><div class="in"><b>Mügo by Kozvrt</b><a href="#tools">Tools</a><a href="#services">Services</a><a href="#key">Get a key</a><a href="#download">Downloads</a><a href="#contact">Contact</a><a href="https://kozvrt.github.io" rel="noopener">Dev Portfolio</a><a href="mailto:kozvrt@gmail.com">kozvrt@gmail.com</a></div></footer>
+<script>{
+  // one page, many views: the #name in the address decides which one shows
+  const views = [...document.querySelectorAll('main > .v')];
+  const nav = document.getElementById('nav'), menu = document.getElementById('menu');
+  const show = () => {
+    const want = location.hash.slice(1);
+    const view = views.find((v) => v.id === want) || views[0];
+    for (const v of views) v.classList.toggle('on', v === view);
+    const part = view.dataset.nav || view.id;
+    for (const a of nav.querySelectorAll('a')) a.toggleAttribute('aria-current', a.getAttribute('href') === '#' + part);
+    nav.classList.remove('open');
+    menu.setAttribute('aria-expanded', 'false');
+    scrollTo(0, 0);
+  };
+  addEventListener('hashchange', show);
+  show();
+  menu.addEventListener('click', () => menu.setAttribute('aria-expanded', String(nav.classList.toggle('open'))));
 
-<footer>
-<div class="wrap">
-<span class="brand" style="font-size:16px;color:var(--ground)">MUGO</span>
-<span>Websites &amp; Google listings for small businesses</span>
-<span><a href="https://kozvrt.github.io" target="_blank" rel="noopener">Developer portfolio</a> · <a href="mailto:Kozvrt@gmail.com">Kozvrt@gmail.com</a> · © 2026</span>
-</div>
-</footer>
+  // the eyes of the ü follow the pointer
+  const word = document.getElementById('word'), pups = [...word.querySelectorAll('.pup')];
+  addEventListener('pointermove', (e) => {
+    const r = word.getBoundingClientRect();
+    if (!r.width) return;
+    const k = 1066 / r.width, x = (e.clientX - r.left) * k, y = (e.clientY - r.top) * k - 78;
+    for (const p of pups) {
+      const dx = x - p.cx.baseVal.value, dy = y - p.cy.baseVal.value, d = Math.hypot(dx, dy) || 1, m = Math.min(18, d / 9);
+      p.style.transform = `translate(${dx / d * m}px,${dy / d * m}px)`;
+    }
+  }, { passive: true });
 
-<script>
-(function(){
-var form=document.getElementById('lead'),status=document.getElementById('status');
-if(!form||!window.fetch)return;
-form.addEventListener('submit',function(e){
-e.preventDefault();
-var data={};
-new FormData(form).forEach(function(v,k){data[k]=v;});
-if(data._honey){return;}
-var btn=form.querySelector('button');
-btn.disabled=true;status.style.color='';status.textContent='Sending...';
-fetch('https://formsubmit.co/ajax/Kozvrt@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-.then(function(r){if(!r.ok)throw new Error('send failed');return r.json();})
-.then(function(){form.reset();status.style.color='#047857';status.textContent="Got it. We'll send your mockup within 2 business days.";})
-.catch(function(){
-var body='Name: '+(data.name||'')+'\nBusiness: '+(data.business||'')+'\nPhone: '+(data.phone||'')+'\nEmail: '+(data.email||'')+'\nReply by: '+(data.reply_by||'')+'\nCurrent website: '+(data.current_website||'')+'\n\n'+(data.message||'');
-status.style.color='#B91C1C';
-status.innerHTML='That did not send. <a href="mailto:Kozvrt@gmail.com?subject='+encodeURIComponent('Free homepage mockup')+'&body='+encodeURIComponent(body)+'">Tap here to email it instead</a>.';
-})
-.then(function(){btn.disabled=false;});
-});
-})();
+  // Downloads: a key opens them
+  const form = document.getElementById('keyform'), msg = document.getElementById('keymsg');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const key = form.key.value.trim().toUpperCase();
+    if (!/^MUGO-[A-Z]{2,6}(-[A-Z0-9]{4}){2}$/.test(key)) {
+      msg.textContent = 'That does not look like a Mügo key. A key looks like MUGO-GOZU-XXXX-XXXX.';
+      return;
+    }
+    if (!/(^|\.)mugo\.lol$/.test(location.hostname)) {
+      msg.textContent = 'This is a preview of the site, so keys are not checked here. On mugo.lol your downloads show up at this point.';
+      return;
+    }
+    msg.textContent = 'Checking your key…';
+    try {
+      const r = await fetch('https://pass.mugo.lol/api/downloads', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ code: key }) });
+      const j = await r.json();
+      if (!r.ok || !j.ok || !Array.isArray(j.files)) throw new Error(j.error || 'no');
+      msg.textContent = '';
+      const list = document.createElement('p');
+      for (const f of j.files) {
+        const a = document.createElement('a');
+        a.className = 'btn';
+        a.href = String(f.url);
+        a.textContent = String(f.name);
+        list.append(a, ' ');
+      }
+      msg.after(list);
+    } catch {
+      msg.textContent = 'Downloads by key are not open yet. Your download link came with your invite. Lost it? Write to us and we send it again.';
+    }
+  });
+}
 </script>
 </body>
 </html>
